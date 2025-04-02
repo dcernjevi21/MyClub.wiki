@@ -1,0 +1,1 @@
+Korisničkoj dokumentaciji se pristupa pritiskom F1 u bilo kojem dijelu aplikacije.
